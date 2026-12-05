@@ -36,7 +36,7 @@ Drones and robot tanks fight over crystal fields. Mine, build, out-think the ene
 - **Veterans.** Units that score kills earn ★ ranks and hit harder.
 - **Watch mode.** Put two AI commanders against each other at up to 4× speed.
 - **After-action report.** An army-strength timeline and the stats that decided the match.
-- **Lightweight.** Zero runtime dependencies; every sound synthesised live, installable to your home screen.
+- **Lightweight.** Zero runtime dependencies; every sound synthesised live, installable to the home screen.
 
 ## Units
 
